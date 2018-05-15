@@ -1,4 +1,13 @@
-Agrotur: Conectando você com a natureza
+![AgroTur](https://github.com/AlanaTenorio/Agrotur/blob/master/Imagens/AgroTurTexto.png?raw=true)
 
-Pitch: https://www.youtube.com/watch?v=2JfccRBJkBU
-Modelo Canvas: https://docs.google.com/document/d/1VDT32AXh0B7k5jYxoBJIdetKX2H68sdCXhJsK61VIsY/edit?usp=sharing
+# &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Conectando você com a natureza
+
+
+# Pitch:
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=2JfccRBJkBU" target="_blank"><img src="https://github.com/AlanaTenorio/Agrotur/blob/master/Imagens/YouTube%20Tumbnail.png?raw=true" 
+alt="AgroTur Pitch" width="640" height="480" border="10" /></a>
+# Canvas:
+<a href="https://docs.google.com/document/d/1VDT32AXh0B7k5jYxoBJIdetKX2H68sdCXhJsK61VIsY/edit?usp=sharing
+" target="_blank"><img src="https://github.com/AlanaTenorio/Agrotur/blob/master/Imagens/Canvas.PNG?raw=true" 
+alt="AgroTur Canvas Model" width="640" height="440" border="10" /></a>
+
