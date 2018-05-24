@@ -14,4 +14,7 @@ alt="AgroTur Canvas Model" width="640" height="440" border="10" /></a>
 <a href="https://docs.google.com/spreadsheets/d/1LCoF3Dv6m7EMTMxrdwvPdmRMxxg24ODdDbaYMFvnjgk/edit?usp=sharing
 " target="_blank"><img src="https://github.com/AlanaTenorio/Agrotur/blob/master/Imagens/matriz%20de%20valor.png" 
 alt="AgroTur Matriz de valor" width="640" height="440" border="10" /></a>
+# Protótipos de Tela:
+<a href="https://balsamiq.cloud/swpdt7q/pxqwdk4/r1607" target="_blank"> Protótipos de Tela</a>
+
 
