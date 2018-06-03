@@ -1,20 +1,10 @@
-![AgroTur](https://github.com/AlanaTenorio/Agrotur/blob/master/Imagens/AgroTurTexto.png?raw=true)
+![AgroTur](https://github.com/AlanaTenorio/Agrotur/blob/master/Wiki/Imagens/AgroTurTexto.png?raw=true)
 
 # &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Conectando você com a natureza
 
+O AgroTur é uma plataforma onde pessoas podem buscar e contratar serviços de turismo rural. E também oferecer esse tipo de serviço. Nesta Wiki, podem ser encontrados os seguintes artefatos do projeto: [informações sobre o modelo de negócio](https://github.com/AlanaTenorio/Agrotur/wiki/O-AgroTur-como-neg%C3%B3cio); [interface do usuário](https://github.com/AlanaTenorio/Agrotur/wiki/Interface-do-Usu%C3%A1rio); [modelos do banco de dados](https://github.com/AlanaTenorio/Agrotur/wiki/Banco-de-Dados); [informações sobre a arquitetura do sistema](https://github.com/AlanaTenorio/Agrotur/wiki/Arquitetura-do-Sistema); e [informações sobre a equipe](https://github.com/AlanaTenorio/Agrotur/wiki/Equipe).
 
-# Pitch:
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=2JfccRBJkBU" target="_blank"><img src="https://github.com/AlanaTenorio/Agrotur/blob/master/Imagens/YouTube%20Tumbnail.png?raw=true" 
-alt="AgroTur Pitch" width="640" height="480" border="10" /></a>
-# Canvas:
-<a href="https://docs.google.com/document/d/1VDT32AXh0B7k5jYxoBJIdetKX2H68sdCXhJsK61VIsY/edit?usp=sharing
-" target="_blank"><img src="https://github.com/AlanaTenorio/Agrotur/blob/master/Imagens/Canvas.PNG?raw=true" 
-alt="AgroTur Canvas Model" width="640" height="440" border="10" /></a>
-# Matriz de avaliação de valor:
-<a href="https://docs.google.com/spreadsheets/d/1LCoF3Dv6m7EMTMxrdwvPdmRMxxg24ODdDbaYMFvnjgk/edit?usp=sharing
-" target="_blank"><img src="https://github.com/AlanaTenorio/Agrotur/blob/master/Imagens/matriz.png" 
-alt="AgroTur Matriz de valor" width="640" height="440" border="10" /></a>
-# Protótipos de Tela:
-<a href="https://balsamiq.cloud/swpdt7q/pxqwdk4/r1607" target="_blank"> Protótipos de Tela</a>
-
-
+O Agrotur oferece:
+* Um catálogo de propriedades que ofertam serviços de turismo rural;
+* A possibilidade de ofertar ou contratar estes serviços dentro da plataforma;
+* Um sistema de recomendações que visa ajudar na busca por estes serviços.
