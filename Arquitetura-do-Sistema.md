@@ -17,4 +17,4 @@ O MVC (Model-View-Controller) é um padrão de arquitetura de software que possi
 
 **Roteamento:** O Laravel possui um sistema que permite mapear rapidamente rotas com o controlador. Elas podem ser separadas em rotas de API e da Web.
 
-Alternativamente ler [isto](https://www.linkedin.com/pulse/why-laravel-mvc-framework-you-should-forget-kali-dass/) e [isto](https://laracasts.com/discuss/channels/laravel/what-is-the-actual-laravel-architecture-is-it-realy-mvc-architecture?page=1) a respeito de como o Laravel não é exatamente um framework MVC e de como o MVC não é o bastante para englobar todos os aspectos de um sistema Web moderno.
+Alternativamente, ler [isto](https://www.linkedin.com/pulse/why-laravel-mvc-framework-you-should-forget-kali-dass/) e [isto](https://laracasts.com/discuss/channels/laravel/what-is-the-actual-laravel-architecture-is-it-realy-mvc-architecture?page=1) a respeito de como o Laravel não é exatamente um framework MVC e de como o MVC não é o bastante para englobar todos os aspectos de um sistema Web moderno.
