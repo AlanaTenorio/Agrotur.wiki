@@ -1,7 +1,7 @@
 # Arquitetura do Sistema
 
 ## Framework adotado
-O AgroTur é desenvolvido sobre o Laravel, um framework PHP para aplicações Web que segue o padrão MVC. O Laravel é versátil e robusto. Possui uma sintaxe simples e concisa, um sistema modular com gerenciador de dependências dedicado, várias formas de acesso a bancos de dados relacionais e utilitários para o auxílio no desenvolvimento e manutenção de sistemas. Ele é o framework web mais usado atualmente.
+O AgroTur é desenvolvido sobre o Laravel, um framework PHP para aplicações Web versátil e robusto que possui uma sintaxe simples e concisa, um sistema modular com gerenciador de dependências dedicado, várias formas de acesso a bancos de dados relacionais e utilitários para o auxílio no desenvolvimento e manutenção de sistemas. Ele é o framework web mais usado atualmente.
 
 
 ### Padrão MVC no Laravel
