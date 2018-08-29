@@ -1,0 +1,2 @@
+* Apresentação final: https://docs.google.com/presentation/d/1STQ4jOE3GOsNV4CLpgaXBfnukJh907W04KfwIOOA5Z4/edit?usp=sharing
+* Documento de práticas de ES: https://docs.google.com/document/d/1n8Q5zkkAdypODjxy5czWRoDIQwosiInRbqoZNefCwus/edit?usp=sharing
